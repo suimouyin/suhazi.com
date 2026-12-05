@@ -1,4 +1,4 @@
-Self-hosted fonts for sui.pink
+Self-hosted fonts for suhazi.com
 
 Playfair Display: Google Fonts CSS API version v40, Latin subset.
 Open Sans: Google Fonts CSS API version v44, Latin subset.
